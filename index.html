@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5ead8">
+  <title>متجر المكياج | Tojan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="الصفحة الرئيسية">✨ متجر المكياج</a>
+    <button class="cart-toggle" id="cartToggle" type="button">🛍️ السلة <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">TOJAN BEAUTY</p>
+      <h1>✨ متجر المكياج ✨</h1>
+      <p>كل ما تحتاجينه لإطلالة ناعمة وأنيقة</p>
+    </section>
+
+    <section class="products-section" aria-label="المنتجات">
+      <div class="section-heading">
+        <h2>منتجاتنا</h2>
+        <span>اختاري لمستك المفضلة ♡</span>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="cart-panel" id="cartPanel" hidden>
+      <div class="cart-heading">
+        <h2>🛍️ سلة المشتريات</h2>
+        <button id="closeCart" class="close-button" type="button" aria-label="إغلاق">×</button>
+      </div>
+      <div id="cartItems" class="cart-items">السلة فارغة حالياً</div>
+      <div class="cart-total"><span>المجموع</span><strong id="cartTotal">0.00 JD</strong></div>
+      <p class="cart-note">هذا متجر تجريبي للعرض، ولا تتم معالجة مدفوعات حقيقية.</p>
+    </section>
+  </main>
+
+  <footer>صُنع بكل حب بواسطة Tojan Safi ♡</footer>
+  <script src="script.js"></script>
+</body>
+</html>
